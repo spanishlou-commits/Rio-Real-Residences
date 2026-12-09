@@ -1,5 +1,45 @@
 [
   {
+    "id": "rrr-005",
+    "title": "Vista Golf",
+    "slug": "vista-golf-rio-real",
+    "url": "vista-golf-rio-real",
+    "type": "Apartment",
+    "status": "Exclusive",
+    "price": 995000,
+    "currency": "EUR",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "built": 159,
+    "plot": null,
+    "terrace": 46,
+    "location": "Río Real Golf, Marbella East",
+    "neighbourhood": "Rio Real",
+    "neighbourhoodAliases": [
+      "Rio Real Golf"
+    ],
+    "description": "Beautifully spacious three-bedroom frontline golf apartment with two generous terraces and panoramic views across Río Real Golf, the mountains and the Mediterranean.",
+    "features": [
+      "Frontline golf",
+      "Panoramic golf, mountain and sea views",
+      "Open-plan living, dining and kitchen",
+      "Two terraces",
+      "Principal suite with bath and walk-in shower",
+      "Communal pool",
+      "Two parking spaces",
+      "Storage room",
+      "Barrier-access private road"
+    ],
+    "images": [
+      "images/properties/vista-golf/Vista Golf Rio Real Apartment Living Dining Room.jpg",
+      "images/properties/vista-golf/Rio Real Golf Apartment Terrace.jpg",
+      "images/properties/vista-golf/Vista Golf Rio Real Apartment Sea view.jpg"
+    ],
+    "mainImage": "images/properties/vista-golf/Vista Golf Rio Real Apartment Living Dining Room.jpg",
+    "exclusive": true,
+    "new": true
+  },
+  {
     "id": "rrr-002",
     "title": "Jardines de las Lomas",
     "slug": "jardines-de-las-lomas",
